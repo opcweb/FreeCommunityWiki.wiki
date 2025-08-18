@@ -1,1 +1,4 @@
-Welcome to the FreeCommunityWIki wiki!
+# Welcome
+자유 커뮤니티에 오신 것을 환영합니다.
+
+자유로운 커뮤니티와 관련된 것들에 대해 서술하는 위키입니다.
