@@ -1,7 +1,7 @@
 # 개요
 PGP는 데이터 암호화에 사용되는 방식이다. 보통 이메일에 사용되지만 모든 분야에서 사용 가능하다.
 
-설마 암호화와 복호화를 모르는 사람이 있다면 이걸 읽도록 하자. [[암호화와 복호화](https://www.notion.so/24e8f1499e6e8046bd1fdf7286a965be?pvs=21)](https://www.notion.so/24e8f1499e6e8046bd1fdf7286a965be?pvs=21) 
+설마 암호화와 복호화를 모르는 사람이 있다면 이걸 읽도록 하자. [암호화와 복호화](https://www.notion.so/24e8f1499e6e8046bd1fdf7286a965be?pvs=21)](https://www.notion.so/24e8f1499e6e8046bd1fdf7286a965be?pvs=21) 
 
 # PGP로 할 수 있는 것들
 
